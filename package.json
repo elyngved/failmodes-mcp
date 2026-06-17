@@ -1,0 +1,35 @@
+{
+  "name": "failmodes-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Fail Modes taxonomy — a knowledge base of AI system failure modes",
+  "type": "module",
+  "license": "MIT",
+  "author": "Erik Lyngved <elyngved@gmail.com>",
+  "homepage": "https://www.failmodes.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elyngved/failmodes-mcp.git"
+  },
+  "keywords": ["mcp", "ai", "failure-modes", "taxonomy"],
+  "bin": {
+    "failmodes-mcp": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.4.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
