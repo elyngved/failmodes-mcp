@@ -1,6 +1,7 @@
 {
   "name": "failmodes-mcp",
   "version": "0.1.0",
+  "mcpName": "io.github.elyngved/failmodes",
   "description": "MCP server for the Fail Modes taxonomy — a knowledge base of AI system failure modes",
   "type": "module",
   "license": "MIT",
